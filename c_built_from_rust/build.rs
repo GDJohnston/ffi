@@ -5,8 +5,8 @@ fn main() {
 }
 
 fn build_c_lib() {
-    println!("cargo::rerun-if-changed=src/hello/hello.c");
+    println!("cargo::rerun-if-changed=lib/hello/hello.c");
     cc::Build::new()
-        .file("src/hello/hello.c")
+        .file("lib/hello/hello.c")
         .compile("hello");
 }
