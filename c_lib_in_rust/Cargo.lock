@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "c_in_rust"
+name = "c_lib_in_rust"
 version = "0.1.0"
