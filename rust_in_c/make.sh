@@ -1,8 +1,12 @@
 #! /bin/sh
 
-RUST_LIB_PATH=target/debug/deps/
+RUST_ROOT=lib
+RUST_LIB_PATH=$RUST_ROOT/target/debug/deps/
 
+CURRENT_DIR=$(pwd)
+cd $RUST_ROOT
 cargo build
+cd $CURRENT_DIR
 
 if [ ! -d ./build ]; then
     mkdir ./build
